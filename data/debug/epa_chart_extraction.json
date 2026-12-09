@@ -1,14 +1,5 @@
 {
-  "generated": "2026-12-09T04:35:49.877708+00:00",
-  "plot": {
-    "left": 63,
-    "right": 665,
-    "top": 60,
-    "bottom": 440,
-    "method": "fallback"
-  },
-  "ocr_preview": "S [m(TEM)]\n\n100.4\n\n1003\n\n1002\n\n100.1\n\n1009\n\n98\n\n007\n\n298\n\n095\n\n00.8\n\n093\n\n092\n\n20.1\n\n290\n\nBANGOR / Stage\n\n10.09.26 1809.28 26.00.28 04.1026\nLast value at 08.12.26 23:95 90,120 m (TBM)\n\nResponsible: Environmental Protection Agency\nEPA\n\n1240.28 20.10.28 28.10.28 06.11.26\n\n49.11.28 21.1128 20.11.28 07.1226\nRaw 15min data\n\n09.12.2026 04:13\n\nAC KISTERS\n",
-  "point_count": 602,
-  "confidence": "medium",
-  "success": true
+  "generated": "2026-12-09T18:24:30.763114+00:00",
+  "success": false,
+  "error": "503 Server Error: Service Unavailable for url: https://epawebapp.epa.ie/Hydronet/output/internet/stations/CAS/33008/S/extralarge_3m_extralarge.png"
 }
