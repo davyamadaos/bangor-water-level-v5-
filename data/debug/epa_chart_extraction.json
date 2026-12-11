@@ -1,5 +1,14 @@
 {
-  "generated": "2026-12-10T07:45:51.221709+00:00",
-  "success": false,
-  "error": "503 Server Error: Service Unavailable for url: https://epawebapp.epa.ie/Hydronet/output/internet/stations/CAS/33008/S/extralarge_3m_extralarge.png"
+  "generated": "2026-12-11T00:52:03.638249+00:00",
+  "plot": {
+    "left": 63,
+    "right": 665,
+    "top": 60,
+    "bottom": 440,
+    "method": "fallback"
+  },
+  "ocr_preview": "S [m(TEM)]\n\n100.4\n\n1003\n\n1002\n\n100.1\n\n1009\n\n98\n\n007\n\n298\n\n095\n\n00.8\n\n093\n\n092\n\n20.1\n\n290\n\nBANGOR / Stage\n\n11.09.26 1909.28 27.00.28 06.10.26\nLastvalue at 10.12.28 19:95 90.387 m (TBM)\n\nResponsible: Environmental Protection Agency\nEPA\n\n194028 21.1028 29.10.28 06.11.26\n\n1411.28 22.1128 30.11.28 08.1226\nRaw 15min data\n\n10.12.2028 23:37\n\nAC KISTERS\n",
+  "point_count": 602,
+  "confidence": "medium",
+  "success": true
 }

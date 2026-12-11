@@ -1,1 +1,4216 @@
-[]
+[
+  {
+    "timestamp": "2026-09-12T00:52:06.590843+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-12T04:27:23.534405+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-12T08:02:40.477935+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-12T11:37:57.421463+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-12T15:13:14.364989+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-12T18:48:31.308515+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-12T22:23:48.252042+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-13T01:59:05.195568+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-13T05:34:22.139097+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-13T09:09:39.082623+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-13T12:44:56.026150+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-13T16:20:12.969676+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-13T19:55:29.913201+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-13T23:30:46.856727+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-14T03:06:03.800251+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-14T06:41:20.743777+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-14T10:16:37.687303+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-14T13:51:54.630828+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-14T17:27:11.574354+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-14T21:02:28.517879+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-15T00:37:45.461405+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-15T04:13:02.404930+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-15T07:48:19.348456+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-15T11:23:36.291982+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-15T14:58:53.235507+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-15T18:34:10.179033+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-15T22:09:27.122558+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-16T01:44:44.066084+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-16T05:20:01.009610+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-16T08:55:17.953135+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-16T12:30:34.896661+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-16T16:05:51.840186+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-16T19:41:08.783712+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-16T23:16:25.727238+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-17T02:51:42.670763+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-17T06:26:59.614290+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-17T10:02:16.557816+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-17T13:37:33.501342+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-17T17:12:50.444867+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-17T20:48:07.388392+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-18T00:23:24.331918+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-18T03:58:41.275443+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-18T07:33:58.218969+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-18T11:09:15.162495+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-18T14:44:32.106020+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-18T18:19:49.049546+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-18T21:55:05.993072+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-19T01:30:22.936598+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-19T05:05:39.880123+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-19T08:40:56.823649+00:00",
+    "level_m": 95.079,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-19T12:16:13.767175+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-19T15:51:30.710700+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-19T19:26:47.654225+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-19T23:02:04.597752+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-20T02:37:21.541277+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-20T06:12:38.484803+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-20T09:47:55.428328+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-20T13:23:12.371854+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-20T16:58:29.315378+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-20T20:33:46.258904+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-21T00:09:03.202430+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-21T03:44:20.145955+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-21T07:19:37.089481+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-21T10:54:54.033006+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-21T14:30:10.976532+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-21T18:05:27.920059+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-21T21:40:44.863584+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-22T01:16:01.807110+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-22T04:51:18.750634+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-22T08:26:35.694160+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-22T12:01:52.637686+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-22T15:37:09.581211+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-22T19:12:26.524737+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-22T22:47:43.468262+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-23T02:23:00.411788+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-23T05:58:17.355314+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-23T09:33:34.298839+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-23T13:08:51.242366+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-23T16:44:08.185891+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-23T20:19:25.129416+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-23T23:54:42.072942+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-24T03:29:59.016467+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-24T07:05:15.959993+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-24T10:40:32.903518+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-24T14:15:49.847044+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-24T17:51:06.790570+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-24T21:26:23.734095+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-25T01:01:40.677621+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-25T04:36:57.621146+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-25T08:12:14.564672+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-25T11:47:31.508198+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-25T15:22:48.451723+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-25T18:58:05.395249+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-25T22:33:22.338774+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-26T02:08:39.282299+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-26T05:43:56.225825+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-26T09:19:13.169350+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-26T12:54:30.112876+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-26T16:29:47.056401+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-26T20:05:03.999928+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-26T23:40:20.943453+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-27T03:15:37.886979+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-27T06:50:54.830505+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-27T10:26:11.774030+00:00",
+    "level_m": 95.079,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-27T14:01:28.717556+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-27T17:36:45.661081+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-27T21:12:02.604607+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-28T00:47:19.548133+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-28T04:22:36.491658+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-28T07:57:53.435185+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-28T11:33:10.378710+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-28T15:08:27.322236+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-28T18:43:44.265762+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-28T22:19:01.209287+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-29T01:54:18.152813+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-29T05:29:35.096337+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-29T09:04:52.039863+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-29T12:40:08.983389+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-29T16:15:25.926914+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-29T19:50:42.870440+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-29T23:25:59.813965+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-30T03:01:16.757491+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-30T06:36:33.701017+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-30T10:11:50.644542+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-30T13:47:07.588068+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-30T17:22:24.531594+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-09-30T20:57:41.475120+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-01T00:32:58.418646+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-01T04:08:15.362171+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-01T07:43:32.305698+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-01T11:18:49.249223+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-01T14:54:06.192749+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-01T18:29:23.136274+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-01T22:04:40.079800+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-02T01:39:57.023351+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-02T05:15:13.966876+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-02T08:50:30.910403+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-02T12:25:47.853928+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-02T16:01:04.797454+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-02T19:36:21.740980+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-02T23:11:38.684505+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-03T02:46:55.628031+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-03T06:22:12.571556+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-03T09:57:29.515082+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-03T13:32:46.458608+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-03T17:08:03.402133+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-03T20:43:20.345659+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-04T00:18:37.289184+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-04T03:53:54.232710+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-04T07:29:11.176236+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-04T11:04:28.119760+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-04T14:39:45.063286+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-04T18:15:02.006811+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-04T21:50:18.950337+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-05T01:25:35.893863+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-05T05:00:52.837388+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-05T08:36:09.780914+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-05T12:11:26.724439+00:00",
+    "level_m": 95.079,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-05T15:46:43.667965+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-05T19:22:00.611491+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-05T22:57:17.555016+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-06T02:32:34.498542+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-06T06:07:51.442067+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-06T09:43:08.385593+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-06T13:18:25.329119+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-06T16:53:42.272644+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-06T20:28:59.216170+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-07T00:04:16.159695+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-07T03:39:33.103221+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-07T07:14:50.046747+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-07T10:50:06.990271+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-07T14:25:23.933797+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-07T18:00:40.877322+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-07T21:35:57.820848+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-08T01:11:14.764373+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-08T04:46:31.707899+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-08T08:21:48.651425+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-08T11:57:05.594950+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-08T15:32:22.538476+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-08T19:07:39.482001+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-08T22:42:56.425527+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-09T02:18:13.369053+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-09T05:53:30.312578+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-09T09:28:47.256104+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-09T13:04:04.199629+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-09T16:39:21.143155+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-09T20:14:38.086680+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-09T23:49:55.030205+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-10T03:25:11.973731+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-10T07:00:28.917256+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-10T10:35:45.860782+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-10T14:11:02.804308+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-10T17:46:19.747833+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-10T21:21:36.691359+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-11T00:56:53.634884+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-11T04:32:10.578409+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-11T08:07:27.521935+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-11T11:42:44.465460+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-11T15:18:01.408986+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-11T18:53:18.352511+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-11T22:28:35.296036+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-12T02:03:52.239580+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-12T05:39:09.183105+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-12T09:14:26.126631+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-12T12:49:43.070156+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-12T16:25:00.013682+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-12T20:00:16.957208+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-12T23:35:33.900732+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-13T03:10:50.844258+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-13T06:46:07.787783+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-13T10:21:24.731309+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-13T13:56:41.674833+00:00",
+    "level_m": 95.079,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-13T17:31:58.618360+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-13T21:07:15.561886+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-14T00:42:32.505411+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-14T04:17:49.448936+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-14T07:53:06.392461+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-14T11:28:23.335987+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-14T15:03:40.279513+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-14T18:38:57.223038+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-14T22:14:14.166564+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-15T01:49:31.110088+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-15T05:24:48.053614+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-15T09:00:04.997140+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-15T12:35:21.940665+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-15T16:10:38.884191+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-15T19:45:55.827716+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-15T23:21:12.771241+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-16T02:56:29.714767+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-16T06:31:46.658292+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-16T10:07:03.601818+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-16T13:42:20.545343+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-16T17:17:37.488869+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-16T20:52:54.432395+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-17T00:28:11.375920+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-17T04:03:28.319446+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-17T07:38:45.262971+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-17T11:14:02.206497+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-17T14:49:19.150023+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-17T18:24:36.093547+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-17T21:59:53.037073+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-18T01:35:09.980598+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-18T05:10:26.924124+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-18T08:45:43.867650+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-18T12:21:00.811175+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-18T15:56:17.754701+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-18T19:31:34.698226+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-18T23:06:51.641752+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-19T02:42:08.585276+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-19T06:17:25.528802+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-19T09:52:42.472328+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-19T13:27:59.415853+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-19T17:03:16.359379+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-19T20:38:33.302903+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-20T00:13:50.246429+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-20T03:49:07.189956+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-20T07:24:24.133480+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-20T10:59:41.077006+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-20T14:34:58.020531+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-20T18:10:14.964057+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-20T21:45:31.907583+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-21T01:20:48.851107+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-21T04:56:05.794633+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-21T08:31:22.738158+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-21T12:06:39.681684+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-21T15:41:56.625210+00:00",
+    "level_m": 95.079,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-21T19:17:13.568735+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-21T22:52:30.512261+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-22T02:27:47.455786+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-22T06:03:04.399312+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-22T09:38:21.342838+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-22T13:13:38.286363+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-22T16:48:55.229888+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-22T20:24:12.173413+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-22T23:59:29.116939+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-23T03:34:46.060465+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-23T07:10:03.003990+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-23T10:45:19.947516+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-23T14:20:36.891041+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-23T17:55:53.834567+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-23T21:31:10.778093+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-24T01:06:27.721618+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-24T04:41:44.665143+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-24T08:17:01.608668+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-24T11:52:18.552194+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-24T15:27:35.495719+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-24T19:02:52.439245+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-24T22:38:09.382771+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-25T02:13:26.326296+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-25T05:48:43.269821+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-25T09:24:00.213346+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-25T12:59:17.156872+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-25T16:34:34.100398+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-25T20:09:51.043923+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-25T23:45:07.987449+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-26T03:20:24.930974+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-26T06:55:41.874500+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-26T10:30:58.818026+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-26T14:06:15.761550+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-26T17:41:32.705076+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-26T21:16:49.648601+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-27T00:52:06.592127+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-27T04:27:23.535653+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-27T08:02:40.479178+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-27T11:37:57.422703+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-27T15:13:14.366228+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-27T18:48:31.309754+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-27T22:23:48.253280+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-28T01:59:05.196805+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-28T05:34:22.140331+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-28T09:09:39.083856+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-28T12:44:56.027381+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-28T16:20:12.970907+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-28T19:55:29.914432+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-28T23:30:46.857958+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-29T03:06:03.801482+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-29T06:41:20.745008+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-29T10:16:37.688534+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-29T13:51:54.632059+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-29T17:27:11.575585+00:00",
+    "level_m": 95.079,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-29T21:02:28.519110+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-30T00:37:45.462636+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-30T04:13:02.406161+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-30T07:48:19.349687+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-30T11:23:36.293213+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-30T14:58:53.236738+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-30T18:34:10.180263+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-30T22:09:27.123788+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-31T01:44:44.067314+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-31T05:20:01.010840+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-31T08:55:17.954365+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-31T12:30:34.897891+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-31T16:05:51.841416+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-31T19:41:08.784942+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-10-31T23:16:25.728468+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-01T02:51:42.671992+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-01T06:26:59.615518+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-01T10:02:16.559043+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-01T13:37:33.502569+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-01T17:12:50.446095+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-01T20:48:07.389620+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-02T00:23:24.333146+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-02T03:58:41.276671+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-02T07:33:58.220197+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-02T11:09:15.163723+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-02T14:44:32.107248+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-02T18:19:49.050774+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-02T21:55:05.994299+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-03T01:30:22.937825+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-03T05:05:39.881351+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-03T08:40:56.824876+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-03T12:16:13.768402+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-03T15:51:30.711927+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-03T19:26:47.655453+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-03T23:02:04.598979+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-04T02:37:21.542504+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-04T06:12:38.486030+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-04T09:47:55.429555+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-04T13:23:12.373081+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-04T16:58:29.316606+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-04T20:33:46.260132+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-05T00:09:03.203657+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-05T03:44:20.147182+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-05T07:19:37.090708+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-05T10:54:54.034233+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-05T14:30:10.977759+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-05T18:05:27.921285+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-05T21:40:44.864810+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-06T01:16:01.808335+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-06T04:51:18.751860+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-06T08:26:35.695386+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-06T12:01:52.638912+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-06T15:37:09.582437+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-06T19:12:26.525962+00:00",
+    "level_m": 95.079,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-06T22:47:43.469490+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-07T02:23:00.413016+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-07T05:58:17.356542+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-07T09:33:34.300066+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-07T13:08:51.243592+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-07T16:44:08.187117+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-07T20:19:25.130643+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-07T23:54:42.074168+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-08T03:29:59.017693+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-08T07:05:15.961219+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-08T10:40:32.904744+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-08T14:15:49.848270+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-08T17:51:06.791795+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-08T21:26:23.735320+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-09T01:01:40.678846+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-09T04:36:57.622371+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-09T08:12:14.565897+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-09T11:47:31.509423+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-09T15:22:48.452948+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-09T18:58:05.396474+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-09T22:33:22.339999+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-10T02:08:39.283524+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-10T05:43:56.227049+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-10T09:19:13.170575+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-10T12:54:30.114101+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-10T16:29:47.057627+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-10T20:05:04.001153+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-10T23:40:20.944678+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-11T03:15:37.888204+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-11T06:50:54.831730+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-11T10:26:11.775255+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-11T14:01:28.718781+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-11T17:36:45.662306+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-11T21:12:02.605832+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-12T00:47:19.549357+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-12T04:22:36.492882+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-12T07:57:53.436408+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-12T11:33:10.379933+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-12T15:08:27.323459+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-12T18:43:44.266984+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-12T22:19:01.210509+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-13T01:54:18.154035+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-13T05:29:35.097560+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-13T09:04:52.041086+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-13T12:40:08.984612+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-13T16:15:25.928137+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-13T19:50:42.871663+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-13T23:25:59.815188+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-14T03:01:16.758714+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-14T06:36:33.702240+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-14T10:11:50.645765+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-14T13:47:07.589290+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-14T17:22:24.532815+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-14T20:57:41.476341+00:00",
+    "level_m": 95.079,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-15T00:32:58.419867+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-15T04:08:15.363392+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-15T07:43:32.306918+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-15T11:18:49.250443+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-15T14:54:06.193969+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-15T18:29:23.137494+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-15T22:04:40.081020+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-16T01:39:57.024545+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-16T05:15:13.968070+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-16T08:50:30.911596+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-16T12:25:47.855121+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-16T16:01:04.798647+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-16T19:36:21.742173+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-16T23:11:38.685697+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-17T02:46:55.629223+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-17T06:22:12.572748+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-17T09:57:29.516274+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-17T13:32:46.459799+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-17T17:08:03.403324+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-17T20:43:20.346850+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-18T00:18:37.290375+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-18T03:53:54.233901+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-18T07:29:11.177427+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-18T11:04:28.120952+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-18T14:39:45.064478+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-18T18:15:02.008016+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-18T21:50:18.951546+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-19T01:25:35.895074+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-19T05:00:52.838599+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-19T08:36:09.782126+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-19T12:11:26.725651+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-19T15:46:43.669176+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-19T19:22:00.612702+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-19T22:57:17.556227+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-20T02:32:34.499753+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-20T06:07:51.443278+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-20T09:43:08.386804+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-20T13:18:25.330330+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-20T16:53:42.273855+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-20T20:28:59.217380+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-21T00:04:16.160905+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-21T03:39:33.104432+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-21T07:14:50.047958+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-21T10:50:06.991483+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-21T14:25:23.935010+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-21T18:00:40.878534+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-21T21:35:57.822060+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-22T01:11:14.765585+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-22T04:46:31.709111+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-22T08:21:48.652637+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-22T11:57:05.596162+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-22T15:32:22.539688+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-22T19:07:39.483212+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-22T22:42:56.426738+00:00",
+    "level_m": 95.079,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-23T02:18:13.370264+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-23T05:53:30.313789+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-23T09:28:47.257315+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-23T13:04:04.200840+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-23T16:39:21.144366+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-23T20:14:38.087892+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-23T23:49:55.031417+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-24T03:25:11.974943+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-24T07:00:28.918468+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-24T10:35:45.861994+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-24T14:11:02.805519+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-24T17:46:19.749044+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-24T21:21:36.692570+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-25T00:56:53.636095+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-25T04:32:10.579620+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-25T08:07:27.523146+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-25T11:42:44.466671+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-25T15:18:01.410197+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-25T18:53:18.353722+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-25T22:28:35.297247+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-26T02:03:52.240773+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-26T05:39:09.184298+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-26T09:14:26.127824+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-26T12:49:43.071348+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-26T16:25:00.014874+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-26T20:00:16.958400+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-26T23:35:33.901925+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-27T03:10:50.845451+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-27T06:46:07.788976+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-27T10:21:24.732502+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-27T13:56:41.676027+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-27T17:31:58.619552+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-27T21:07:15.563078+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-28T00:42:32.506603+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-28T04:17:49.450129+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-28T07:53:06.393654+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-28T11:28:23.337180+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-28T15:03:40.280705+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-28T18:38:57.224230+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-28T22:14:14.167757+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-29T01:49:31.111282+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-29T05:24:48.054807+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-29T09:00:04.998333+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-29T12:35:21.941858+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-29T16:10:38.885384+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-29T19:45:55.828908+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-29T23:21:12.772434+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-30T02:56:29.715960+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-30T06:31:46.659485+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-30T10:07:03.603011+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-30T13:42:20.546536+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-30T17:17:37.490061+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-11-30T20:52:54.433587+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-01T00:28:11.377112+00:00",
+    "level_m": 95.079,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-01T04:03:28.320638+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-01T07:38:45.264163+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-01T11:14:02.207688+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-01T14:49:19.151214+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-01T18:24:36.094739+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-01T21:59:53.038265+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-02T01:35:09.981790+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-02T05:10:26.925316+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-02T08:45:43.868841+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-02T12:21:00.812366+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-02T15:56:17.755892+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-02T19:31:34.699417+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-02T23:06:51.642943+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-03T02:42:08.586468+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-03T06:17:25.529993+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-03T09:52:42.473519+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-03T13:27:59.417044+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-03T17:03:16.360570+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-03T20:38:33.304095+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-04T00:13:50.247621+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-04T03:49:07.191146+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-04T07:24:24.134671+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-04T10:59:41.078197+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-04T14:34:58.021722+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-04T18:10:14.965248+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-04T21:45:31.908774+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-05T01:20:48.852298+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-05T04:56:05.795824+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-05T08:31:22.739349+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-05T12:06:39.682875+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-05T15:41:56.626401+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-05T19:17:13.569925+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-05T22:52:30.513451+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-06T02:27:47.456976+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-06T06:03:04.400502+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-06T09:38:21.344027+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-06T13:13:38.287552+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-06T16:48:55.231078+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-06T20:24:12.174603+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-06T23:59:29.118129+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-07T03:34:46.061654+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-07T07:10:03.005179+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-07T10:45:19.948705+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-07T14:20:36.892230+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-07T17:55:53.835757+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-07T21:31:10.779282+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-08T01:06:27.722807+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-08T04:41:44.666333+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-08T08:17:01.609858+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-08T11:52:18.553383+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-08T15:27:35.496908+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-08T19:02:52.440434+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-08T22:38:09.383960+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-09T02:13:26.327484+00:00",
+    "level_m": 95.079,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-09T05:48:43.271010+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-09T09:24:00.214535+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-09T12:59:17.158061+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-09T16:34:34.101587+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-09T20:09:51.045112+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-09T23:45:07.988638+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T03:20:24.932163+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T06:55:41.875689+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T10:30:58.819215+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:06:15.762740+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T17:41:32.706266+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T21:16:49.649790+00:00",
+    "level_m": 95.105,
+    "source": "epa_png",
+    "quality": "chart_derived",
+    "confidence": "medium"
+  }
+]
