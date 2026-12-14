@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T02:03:56.049750+00:00",
+  "generated": "2026-12-14T17:17:03.377462+00:00",
   "plot": {
     "left": 63,
     "right": 665,
@@ -7,7 +7,7 @@
     "bottom": 440,
     "method": "fallback"
   },
-  "ocr_preview": "S [m(TEM)]\n\n100.4\n\n1003\n\n1002\n\n100.1\n\n1009\n\n98\n\n007\n\n298\n\n095\n\n00.8\n\n093\n\n092\n\n20.1\n\n290\n\nBANGOR / Stage\n\nane\n\n16.00.26 2300.26 01.10.28 09.10.26 17.10.26 25.10.26 02.11.26 10.11.26 18.11.26 26.1128 04.1228 12.1226\nLastvalue at 13.12.28 23:45 90.368 m (TBM) Raw 1min data\nResponsible: Environmental Protection Agency 14.12.2028 01:31\n\nEPA\n\nAC KISTERS\n",
+  "ocr_preview": "S [m(TEM)]\n\n100.4\n\n1003\n\n1002\n\n100.1\n\n1009\n\n98\n\n007\n\n298\n\n095\n\n00.8\n\n093\n\n092\n\n20.1\n\n290\n\nBANGOR / Stage\n\n16.09.26 2309.28 01.10.28 09.1026\nLastvalue at 14.12.26 16:45 90.805 m (TBM)\n\nResponsible: Environmental Protection Agency\nEPA\n\n17.40.28 28.10.28 02.11.26\n\n10.11.28\n\n18.11.28 26.1128 04.1228 12.1226\nRaw 15min data\n\n14.12.2028 16:44\n\nAC KISTERS\n",
   "point_count": 602,
   "confidence": "medium",
   "success": true
