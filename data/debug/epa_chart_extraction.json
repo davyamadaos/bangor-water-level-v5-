@@ -1,14 +1,5 @@
 {
-  "generated": "2026-12-14T17:17:03.377462+00:00",
-  "plot": {
-    "left": 63,
-    "right": 665,
-    "top": 60,
-    "bottom": 440,
-    "method": "fallback"
-  },
-  "ocr_preview": "S [m(TEM)]\n\n100.4\n\n1003\n\n1002\n\n100.1\n\n1009\n\n98\n\n007\n\n298\n\n095\n\n00.8\n\n093\n\n092\n\n20.1\n\n290\n\nBANGOR / Stage\n\n16.09.26 2309.28 01.10.28 09.1026\nLastvalue at 14.12.26 16:45 90.805 m (TBM)\n\nResponsible: Environmental Protection Agency\nEPA\n\n17.40.28 28.10.28 02.11.26\n\n10.11.28\n\n18.11.28 26.1128 04.1228 12.1226\nRaw 15min data\n\n14.12.2028 16:44\n\nAC KISTERS\n",
-  "point_count": 602,
-  "confidence": "medium",
-  "success": true
+  "generated": "2026-12-15T13:24:36.609320+00:00",
+  "success": false,
+  "error": "HTTPSConnectionPool(host='epawebapp.epa.ie', port=443): Max retries exceeded with url: /Hydronet/output/internet/stations/CAS/33008/S/extralarge_3m_extralarge.png (Caused by ConnectTimeoutError(<HTTPSConnection(host='epawebapp.epa.ie', port=443) at 0x7ca7465d26d0>, 'Connection to epawebapp.epa.ie timed out. (connect timeout=60)'))"
 }
