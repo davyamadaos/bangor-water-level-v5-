@@ -1,9 +1,9 @@
 {
-  "last_update": "2026-12-27T16:04:44.526492+00:00",
+  "last_update": "2026-12-27T20:37:49.454884+00:00",
   "epa_zip_ok": false,
   "epa_png_ok": false,
   "weather_ok": false,
   "rainfall_ok": false,
-  "tide_ok": true,
+  "tide_ok": false,
   "forecast_ok": false
 }
